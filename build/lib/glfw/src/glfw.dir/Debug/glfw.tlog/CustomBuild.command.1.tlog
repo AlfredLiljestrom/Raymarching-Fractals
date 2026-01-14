@@ -1,0 +1,10 @@
+^C:\OPENGLPROJECTS\RAYMARCHING-FRACTALS\LIB\GLFW\SRC\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/OpenGLProjects/Raymarching-Fractals -BC:/OpenGLProjects/Raymarching-Fractals/build --check-stamp-file C:/OpenGLProjects/Raymarching-Fractals/build/lib/glfw/src/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\OpenGLProjects\Raymarching-Fractals\lib\glad\src\glad.c">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\OpenGLProjects\Raymarching-Fractals\src\Main.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\OpenGLProjects\Raymarching-Fractals\src\ShaderManager.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\OpenGLProjects\Raymarching-Fractals\src\VAO.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\OpenGLProjects\Raymarching-Fractals\src\VBO.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\OpenGLProjects\Raymarching-Fractals\src\program.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\OpenGLProjects\Raymarching-Fractals\src\ShaderManager.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\OpenGLProjects\Raymarching-Fractals\src\VAO.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\OpenGLProjects\Raymarching-Fractals\src\VBO.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\OpenGLProjects\Raymarching-Fractals\src\Vectors.hpp">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\OpenGLProjects\Raymarching-Fractals\src\camera.hpp">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\OpenGLProjects\Raymarching-Fractals\src\program.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\OpenGLProjects\Raymarching-Fractals\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\OpenGLProjects\Raymarching-Fractals\shaders\frag_shader.frag">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="C:\OpenGLProjects\Raymarching-Fractals\shaders\vertex_shader.vert">
+      <Filter>shaders</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="headers">
+      <UniqueIdentifier>{FDC5F7DF-4C1D-3A57-81E4-FE6AF462FEC6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders">
+      <UniqueIdentifier>{45081E0C-C4AB-3418-86AC-07C63EFBC579}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources">
+      <UniqueIdentifier>{F47CCA25-9717-3605-9266-E69C622388E4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

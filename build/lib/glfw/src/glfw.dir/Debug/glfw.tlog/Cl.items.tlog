@@ -1,0 +1,15 @@
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\context.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\context.obj
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\init.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\init.obj
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\input.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\input.obj
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\monitor.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\monitor.obj
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\vulkan.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\vulkan.obj
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\window.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\window.obj
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\win32_init.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\win32_init.obj
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\win32_joystick.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\win32_joystick.obj
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\win32_monitor.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\win32_monitor.obj
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\win32_time.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\win32_time.obj
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\win32_thread.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\win32_thread.obj
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\win32_window.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\win32_window.obj
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\wgl_context.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\wgl_context.obj
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\egl_context.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\egl_context.obj
+C:\OpenGLProjects\Raymarching-Fractals\lib\glfw\src\osmesa_context.c;C:\OpenGLProjects\Raymarching-Fractals\build\lib\glfw\src\glfw.dir\Debug\osmesa_context.obj
